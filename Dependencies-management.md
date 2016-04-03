@@ -99,3 +99,12 @@ If you project depends on specific version of hadoop, hive, etc. and you want to
             </dependency>
 ```
 **pig.version** - is version of pig used in your project
+### HBase
+```
+            <dependency>
+                <groupId>org.apache.hbase</groupId>
+                <artifactId>hbase-testing-util</artifactId>
+                <version>${hbase.version}</version>
+            </dependency>
+```
+**hbase.version** - is version of hbase used in your project
