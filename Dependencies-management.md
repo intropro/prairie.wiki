@@ -32,6 +32,11 @@ If you project depends on specific version of hadoop, hive, etc. and you want to
 
             <dependency>
                 <groupId>org.apache.oozie</groupId>
+                <artifactId>oozie-client</artifactId>
+                <version>${oozie.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>org.apache.oozie</groupId>
                 <artifactId>oozie-core</artifactId>
                 <version>${oozie.version}</version>
             </dependency>
